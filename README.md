@@ -28,7 +28,7 @@ The file store needs a writable disk, so run locally or on a VM. For Vercel, swa
 - Swipes are idempotent: a profile can't be swiped twice, and swiped profiles are filtered from `/feed` server-side.
 
 ## Part A: Two feature suggestions
-*(Edit these after using the app yourself.)*
+
 
 **1. Anonymous nudge.** Let a user send a content-free signal ("someone from your college is thinking about you") that never identifies the sender, capped per week. *Why:* crush apps go quiet for days. A privacy-safe nudge gives the other person a reason to return without breaking the promise that nothing is revealed unless mutual.
 
